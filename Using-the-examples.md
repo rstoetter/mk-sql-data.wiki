@@ -7,3 +7,5 @@ Before you can use the following examples you have to prepare things described h
 [[Examples MySQL]]
 
 [[Examples ORACLE]]
+
+[[Examples POSTGRESQL]]

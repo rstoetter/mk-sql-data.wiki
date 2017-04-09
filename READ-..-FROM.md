@@ -65,5 +65,13 @@ French data:
    read streets from "data/es-streets.txt";   
    read zipcodes from "data/es-zips.txt";
    read text from "data/es-text.txt"; 
+
+   # read French data
+   read prenames from "data/fr-prenames.txt";
+   read surnames from "data/fr-surnames.txt";
+   read streets from "data/fr-streets.txt";   
+   read zipcodes from "data/fr-zips.txt";
+   read text from "data/fr-text.txt"; 
+
 ```
 

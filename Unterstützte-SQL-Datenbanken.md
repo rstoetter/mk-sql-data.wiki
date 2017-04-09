@@ -17,7 +17,7 @@
 | Informix       |                          | [[Install pdo_informix]] |
 | MySQL          | gehört dazu              | [[Install pdo_mysql]]    |
 | Oracle         | [[Install ORACLE oci8]]  | [[Install pdo_oci]]      |
-| PostgreSQL     |                          |                          |
+| PostgreSQL     | [[Install PostgreSQL]]   | [[Install PostgreSQL]]   |
 
 ## Testhilfen
 

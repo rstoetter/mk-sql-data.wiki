@@ -29,6 +29,12 @@ Spanische Daten:
 -   data/es-zips.txt
 -   data/es-text.txt 
 
+Französische Daten:
+-   data/fr-prenames.txt
+-   data/fr-surnames.txt
+-   data/fr-streets.txt
+-   data/fr-zips.txt
+-   data/fr-text.txt
 
 ## Syntax:
 
@@ -46,5 +52,30 @@ Spanische Daten:
    read streets from "data/de-streets.txt";    # Straßemverzeichnis
    read zipcodes from "data/de-zips.txt";      # Postleitzahlen und Städte
    read text from "data/de-text.txt";          # Textdaten
+
+
+   # verwende englische Daten
+   read prenames from "data/us-prenames.txt";
+   read surnames from "data/us-surnames.txt";
+   read streets from "data/us-streets.txt";   
+   read zipcodes from "data/us-zips.txt";
+   read text from "data/us-text.txt";   
+
+   # verwende spanische Daten
+   read prenames from "data/es-prenames.txt";
+   read surnames from "data/es-surnames.txt";
+   read streets from "data/es-streets.txt";   
+   read zipcodes from "data/es-zips.txt";
+   read text from "data/es-text.txt"; 
+
+   # verwende französische Daten
+   read prenames from "data/fr-prenames.txt";
+   read surnames from "data/fr-surnames.txt";
+   read streets from "data/fr-streets.txt";   
+   read zipcodes from "data/fr-zips.txt";
+   read text from "data/fr-text.txt"; 
+
+
+
 ```
 

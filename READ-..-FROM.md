@@ -29,6 +29,13 @@ Spanish data:
 -   data/es-zips.txt
 -   data/es-text.txt 
 
+French data:
+-   data/fr-prenames.txt
+-   data/fr-surnames.txt
+-   data/fr-streets.txt
+-   data/fr-zips.txt
+-   data/fr-text.txt
+
 ## Syntax:
 
 ```

@@ -1,3 +1,9 @@
+
+## install the client software package for POSTGRESQL
+[[Install POSTGRESQL client Software]]
+
+## Install the libraries for POSTGRESQL
+
 Installing POSTGRESQL support - native and PDO - under Debian Linux is very easy:
 
 ```

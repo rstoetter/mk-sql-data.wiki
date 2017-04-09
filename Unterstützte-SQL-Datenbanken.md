@@ -15,7 +15,7 @@
 | -------------- | ------------------------ | -------------------------|
 | IBM DB/2       | [[Install ibm_db2]]      | [[Install pdo_ibm]]      |
 | Informix       |                          | [[Install pdo_informix]] |
-| MySQL          | gehört dazu              | [[Install pdo_mysql]]    |
+| MySQL          | gehört zu PHP            | [[Install pdo_mysql]]    |
 | Oracle         | [[Install ORACLE oci8]]  | [[Install pdo_oci]]      |
 | PostgreSQL     | [[Install PostgreSQL]]   | [[Install PostgreSQL]]   |
 

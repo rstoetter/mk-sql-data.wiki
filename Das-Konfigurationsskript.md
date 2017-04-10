@@ -15,7 +15,7 @@ Manche der Kommandos werden sofort ausgeführt und andere wiederum erst nach ein
 
 [[DATABASE PROVIDER IS - (de)]]
 
-[[DBPARAMS - (de) ]]		
+[[DBPARAMS - (de) ]]
 
 [[DELETE CLAUSE FOR - (de)]]
 
@@ -26,6 +26,8 @@ Manche der Kommandos werden sofort ausgeführt und andere wiederum erst nach ein
 [[FILENAME IS - (de)]]
 
 [[INCLUDE TEXT - (de)]]
+
+[[PRIMARY KEY IS - (de)]]
 
 [[READ .. FROM - (de)]]
 

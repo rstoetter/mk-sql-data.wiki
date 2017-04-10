@@ -2,7 +2,7 @@ mk-sql-data runs out of the box. You can use the sample script [[mk-sql-data-00.
 
 Run the command
 
-    mk-sql-data.php --cfg mk-sql-data-00.cmd
+    mk-sql-data.php --config mk-sql-data-00.cmd
 
 Import the generated SQL file into the database with
 

@@ -4,6 +4,8 @@ Der Befehl DBPARAMS konfiguriert den Zugang zur Datenbank und errichtet eine Ver
 
 Falls nicht alle Eintragungen benannt wurden, dann fragt mk-sql-data über einen Kommandozeilenprompt nach den fehlenden Daten.
 
+Verwenden Sie das Kommando DBPARAMS, bevor Sie andere Befehle im Skript benutzen.
+
 ## Syntax:
 ```
   dbparams <localhost>,<schema_name>,<user_name>,<user_password>

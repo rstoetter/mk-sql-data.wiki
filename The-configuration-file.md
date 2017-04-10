@@ -15,7 +15,7 @@ There are commands, which are executed immediately and commands, which are execu
 
 [[DATABASE PROVIDER IS]]
 
-[[DBPARAMS]]		
+[[DBPARAMS]]
 
 [[DELETE CLAUSE FOR]]
 
@@ -27,6 +27,8 @@ There are commands, which are executed immediately and commands, which are execu
 
 [[INCLUDE TEXT]]
 
+[[PRIMARY KEY IS]]
+
 [[READ .. FROM]]
 
 [[RESET]]
@@ -37,7 +39,7 @@ There are commands, which are executed immediately and commands, which are execu
 
 [[WORK ON TABLE]]
 
-## deferred execution during the export 
+## deferred execution during the export
 
 [[FETCH .. USING]]
 

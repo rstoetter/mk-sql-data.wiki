@@ -8,7 +8,7 @@ Use the program "mysql" in order to execute the SQL commands.
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-01.cmd
+./mk-sql-data.php --config examples/mk-sql-data-01.cmd
 ```
 
 ## Import the test data into our database
@@ -24,7 +24,7 @@ Use the program "mysql" in order to execute the SQL commands.
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-02-mysql.cmd
+./mk-sql-data.php --config examples/mk-sql-data-02-mysql.cmd
 ```
 
 ## Import the test data into our database
@@ -40,7 +40,7 @@ Use the program "mysql" in order to execute the SQL commands.
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-02-pdo-mysql.cmd
+./mk-sql-data.php --config examples/mk-sql-data-02-pdo-mysql.cmd
 
 ```
 

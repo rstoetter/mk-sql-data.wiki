@@ -5,7 +5,7 @@ This script file runs against an ORACLE database and creates relational test dat
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-02-oracle.cmd
+./mk-sql-data.php --config examples/mk-sql-data-02-oracle.cmd
 ```
 
 ## Import the test data into our database
@@ -21,7 +21,7 @@ Use the program "sqlplus" in order to execute the SQL commands.
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-02-pdo-oracle.cmd
+./mk-sql-data.php --config examples/mk-sql-data-02-pdo-oracle.cmd
 
 ```
 

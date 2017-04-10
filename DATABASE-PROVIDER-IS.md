@@ -1,6 +1,8 @@
 ## Explanation
 
-the DATABASE PROVIDER command tells mk-sql-data which database is the target one. Default is "MYSQL".
+The DATABASE PROVIDER command tells mk-sql-data which database is the target one. Default is "MYSQL".
+
+The comand is optional, when you are using a PDO interface.
 
 
 ## Syntax:

@@ -4,6 +4,8 @@ DBPARAMS configures the credentials and establishes a database connection to the
 
 If not all credentials are mentioned ( do not forget the commas ), then mk-sql-data will prompt the user for the missing data.
 
+Use the command DBPARAMS before you are applying other commands in the script.
+
 ## Syntax:
 ```
   dbparams <localhost>,<schema_name>,<user_name>,<user_password>
@@ -55,7 +57,7 @@ If not all credentials are mentioned ( do not forget the commas ), then mk-sql-d
   database provider is MYSQL;
   dbparams = "localhost,phpsite,db2phpsite,db2phpsite";
 
-  
+
   # connecting to POSTGRESQL database via the native interface
 
   database provider is "PGSQL";

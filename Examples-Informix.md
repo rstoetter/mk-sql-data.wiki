@@ -8,7 +8,7 @@ Use the program "dbaccess" in order to execute the SQL commands.
 
 ## Run the example script and create the test data
 ```
-./mk-sql-data.php --cfg examples/mk-sql-data-02-pdo-informix.cmd
+./mk-sql-data.php --config examples/mk-sql-data-02-pdo-informix.cmd
 ```
 
 ## Import the test data into our database 

@@ -4,7 +4,7 @@ The command PRIMARY KEY IS tells mk-sql-data, which fields are in the primary ke
 
 Use the command, when you are declaring fields with long texts, which can only be uploaded into the database using chunks (ie: ORACLE).
 
-Do use PRIMARY KEY IS before defining columns via [[SET-..-TO]] oder [[USE-..-AS]]
+Do use PRIMARY KEY IS before defining columns via [[SET-..-TO]] or [[USE-..-AS]]
 
 ## Syntax:
 

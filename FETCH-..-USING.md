@@ -8,6 +8,8 @@ You have to define [[DBPARAMS]] before you can use this feature. mk-sql-data wil
 
 You can declare more than one column name in the FIELDLIST.
 
+The fields mentioned in the FIELDLIST must contain data! mk-sql-data aborts, when there is less than one record in the table it is fetching from as it is impossible for the program to go on without the data it should fetch.
+
 ## Syntax:
 ```
    fetch <FIELDLIST> using <SELECTSTATEMENT>;

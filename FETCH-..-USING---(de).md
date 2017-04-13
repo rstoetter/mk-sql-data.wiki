@@ -8,6 +8,8 @@ Die Verwendung von FETCH bedarf der vorherigen Benutzung des Befehls [[DBPARAMS 
 
 Es ist möglich, in der FIELDLIST mehr als einen Spaltennamen zu verwenden.
 
+Die in der Feldliste benannten Felder müssen stets Daten enthalten, ansonsten bricht mk-sql-data den Programmlauf ab, wenn die Fetch-Tabelle nicht mindestens einen Datensatz enthält, weil es ja dann auf keine Daten zurückgreifen kann, die es zur weiteren Verarbeitung benötigt.
+
 ## Syntax:
 ```
    fetch <FIELDLIST> using <SELECTSTATEMENT>;

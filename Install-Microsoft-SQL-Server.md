@@ -4,7 +4,9 @@
 [[Install Windows Server]]
 
 ## get the MS SQL Server 2014 CD from the Microsoft website
-## get the Microsoft® Command Line Utilities 13.1 for SQL Server® from the Microsoft website
+## get the Microsoft® ODBC driver for SQL Server® from the Microsoft website
+## get the Microsoft® Command Line Utilities for SQL Server® from the Microsoft website
+
 
 ## enable older dot net
 
@@ -27,15 +29,23 @@ setup.exe /Q /ACTION=Install /IAcceptSqlServerLicenseTerms /FEATURES=SQL
   /INSTANCENAME=MSSQLINST
   /SQLSYSADMINACCOUNTS=sqldba
   /SQLSVCACCOUNT=SQL_SVC /SQLSVCPASSWORD=sqlsvc@2017
-  /AGTSVCACCOUNT=AGT_SVC /AGTSVCPASSWORD=agtsvc@2017
-  /ASSYSADMINACCOUNT=sqldba
-  /ADDCURRENTUSERASSQLADMIN
+  /AGTSVCACCOUNT=AGT_SVC /AGTSVCPASSWORD=agtsvc@2017  
 ```
 
+## install the ODBC driver
+```
+
+```
 ## install Microsoft® Command Line Utilities 13.1 for SQL Server®
 ```
 C:
 msi MsSqlCmdLnUtils.msi
+```
+
+## get the ip address of the machine
+
+```
+ipconfig /all
 ```
 
 ## only windows authentification (1) is allowed -> change to mixed authentication (2)

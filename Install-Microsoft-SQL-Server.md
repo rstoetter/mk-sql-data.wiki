@@ -1,5 +1,5 @@
 
-## Install Windows Server
+## Install Windows Server (GUI not needed)
 
 [[Install Windows Server]]
 
@@ -9,8 +9,9 @@
 
 
 ## enable older dot net
-
-dism /online /enable-feature /FeatureName:NetFX3 /all /Source:D.\sources\sxs /LimitAccess
+- we need dot net 3.5
+- use for the following command the windows server cdrom
+dism /online /enable-feature /FeatureName:NetFX3 /all /Source:D:\sources\sxs /LimitAccess
 
 ## create some users
 ```
@@ -34,7 +35,7 @@ setup.exe /Q /ACTION=Install /IAcceptSqlServerLicenseTerms /FEATURES=SQL
 
 ## install the ODBC driver
 ```
-
+msi msodbcsql.msi
 ```
 ## install Microsoft® Command Line Utilities 13.1 for SQL Server®
 ```

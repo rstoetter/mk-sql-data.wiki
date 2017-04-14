@@ -20,7 +20,7 @@ Insert the medium and run the approbriate installer
 
 - ip address is 192.168.1.83
 ```
-rename-computer -newname MSSQLSERVER
+netdom renamecomputer %COMPUTERNAME% /Newname "MSSQLSERVER"
 ```
 ## shutdown the computer
 ```

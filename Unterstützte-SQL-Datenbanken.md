@@ -27,7 +27,7 @@
 | -------------- | -------------------------- | ---------------------------|
 | IBM DB/2       | [[Examples IBM DB2]]       | [[Examples IBM DB2]]       |
 | Informix       |                            | [[Examples Informix]]      |
-| MS SQL Server  | [[Examples MS SQL Server]] | [[Examples MS SQL Server]] |
+| MS SQL Server  | [[Examples Microsoft SQL Server]] | [[Examples Microsoft SQL Server]] |
 | MySQL          | [[Examples MySQL]]         | [[Examples MySQL]]         |
 | Oracle         | [[Examples ORACLE]]        | [[Examples ORACLE]]        |
 | PostgreSQL     |                            |                            |

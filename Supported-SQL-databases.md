@@ -24,12 +24,12 @@
 
 ## Testing HowTo's
 
-| SQL Database   | Native Interface         | PDO-Interface            |
-| -------------- | ------------------------ | -------------------------|
-| IBM DB/2       | [[Examples IBM DB2]]     | [[Examples IBM DB2]]     |
-| Informix       |                          | [[Examples Informix]]    |
+| SQL Database   | Native Interface           | PDO-Interface            |
+| -------------- | -------------------------- | -------------------------|
+| IBM DB/2       | [[Examples IBM DB2]]       | [[Examples IBM DB2]]     |
+| Informix       |                            | [[Examples Informix]]    |
 | MS SQL Server  | [[Examples MS SQL Server]] | [[Examples MS SQL Server]] |
-| MySQL          | [[Examples MySQL]]       | [[Examples MySQL]]       |
-| Oracle         | [[Examples ORACLE]]      | [[Examples ORACLE]]      |
-| PostgreSQL     | [[Examples POSTGRESQL]]  | [[Examples POSTGRESQL]]  |
+| MySQL          | [[Examples MySQL]]         | [[Examples MySQL]]       |
+| Oracle         | [[Examples ORACLE]]        | [[Examples ORACLE]]      |
+| PostgreSQL     | [[Examples POSTGRESQL]]    | [[Examples POSTGRESQL]]  |
 

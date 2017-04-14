@@ -5,6 +5,7 @@
 | ------------- | ------------------ | ----------------- |
 | IBM DB/2      |          X         |         X         |
 | Informix      |                    |         X         |
+| MS SQL Server |          X         |         X         |
 | MySQL         |          X         |         X         |
 | Oracle        |          X         |         X         |
 | PostgreSQL    |                    |                   |
@@ -15,17 +16,19 @@
 | -------------- | ------------------------ | -------------------------|
 | IBM DB/2       | [[Install ibm_db2]]      | [[Install pdo_ibm]]      |
 | Informix       |                          | [[Install pdo_informix]] |
+| MS SQL Server  | [[Install mssql]]        | [[Install mssql]]        |
 | MySQL          | gehört zu PHP            | [[Install pdo_mysql]]    |
 | Oracle         | [[Install ORACLE oci8]]  | [[Install pdo_oci]]      |
 | PostgreSQL     | [[Install PostgreSQL]]   | [[Install PostgreSQL]]   |
 
 ## Testhilfen
 
-| SQL Datenbank  | Natives Interface        | PDO-Schnittstelle        |
-| -------------- | ------------------------ | -------------------------|
-| IBM DB/2       | [[Examples IBM DB2]]     | [[Examples IBM DB2]]     |
-| Informix       |                          | [[Examples Informix]]    |
-| MySQL          | [[Examples MySQL]]       | [[Examples MySQL]]       |
-| Oracle         | [[Examples ORACLE]]      | [[Examples ORACLE]]      |
-| PostgreSQL     |                          |                          |
+| SQL Datenbank  | Natives Interface          | PDO-Schnittstelle          |
+| -------------- | -------------------------- | ---------------------------|
+| IBM DB/2       | [[Examples IBM DB2]]       | [[Examples IBM DB2]]       |
+| Informix       |                            | [[Examples Informix]]      |
+| MS SQL Server  | [[Examples MS SQL Server]] | [[Examples MS SQL Server]] |
+| MySQL          | [[Examples MySQL]]         | [[Examples MySQL]]         |
+| Oracle         | [[Examples ORACLE]]        | [[Examples ORACLE]]        |
+| PostgreSQL     |                            |                            |
 

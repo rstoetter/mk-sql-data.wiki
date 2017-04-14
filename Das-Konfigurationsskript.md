@@ -15,7 +15,7 @@ Manche der Kommandos werden sofort ausgeführt und andere wiederum erst nach ein
 
 [[DATABASE PROVIDER IS - (de)]]
 
-[[DBPARAMS - (de) ]]
+[[CONNECTION PARAMETERS ARE - (de) ]]
 
 [[DELETE CLAUSE FOR - (de)]]
 

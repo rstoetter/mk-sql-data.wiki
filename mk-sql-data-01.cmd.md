@@ -43,7 +43,7 @@
 #
 #	increment <FIELDNAME> depending on <FIELDLIST>;
 #
-#	dbparams = <delimiter> <localhost>,<schema_name>,<user_name>,<user_password>
+#	CONNECTION PARAMETERS ARE <delimiter> <localhost>,<schema_name>,<user_name>,<user_password>
 #		will not be resetted after declaration!
 #		necessary for fetch-commands
 #
@@ -109,7 +109,7 @@ reset actions;
 
 filename is "output/random-fk.sql";
 
-dbparams = "localhost,db2phpsite_test,db2phpsite,db2phpsite";
+CONNECTION PARAMETERS ARE "localhost,db2phpsite_test,db2phpsite,db2phpsite";
 
 read surnames from "data/de-surnames.txt";
 read prenames from "data/de-prenames.txt";

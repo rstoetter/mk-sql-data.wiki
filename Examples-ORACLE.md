@@ -1,3 +1,5 @@
+# check the prerequisites
+Before you can use the examples you have to have installed the fitting PHP libraries ([[Install-ORACLE-oci8]] and [[Install-pdo_oci]] )
 
 # The script file mk-sql-data-02-oracle.cmd
 
@@ -15,7 +17,7 @@ sqlplus64 db2phpsite/db2phpsite@192.168.1.65/XE < output/random-fk-oracle.sql
 
 # The script file mk-sql-data-02-pdo-oracle.cmd
 
-This script file runs against an Oracle database with the PDO interface and creates relational test data. 
+This script file runs against an Oracle database with the PDO interface and creates relational test data.
 
 Use the program "sqlplus" in order to execute the SQL commands.
 
@@ -25,7 +27,7 @@ Use the program "sqlplus" in order to execute the SQL commands.
 
 ```
 
-## Import the test data into our database 
+## Import the test data into our database
 
 ```
 sqlplus64 db2phpsite/db2phpsite@192.168.1.65/XE < output/random-fk-oracle-pdo.sql

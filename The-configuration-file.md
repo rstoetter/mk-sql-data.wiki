@@ -15,7 +15,7 @@ There are commands, which are executed immediately and commands, which are execu
 
 [[DATABASE PROVIDER IS]]
 
-[[DBPARAMS]]
+[[CONNECTION PARAMETERS ARE]]
 
 [[DELETE CLAUSE FOR]]
 

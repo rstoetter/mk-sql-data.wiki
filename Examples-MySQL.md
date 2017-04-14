@@ -1,8 +1,11 @@
-Before you can use the examples you have to prepare the following [[Prerequisites]]
+# check the prerequisites
+Before you can use the examples you have to have installed the fitting PHP libraries ( [[Install-pdo_mysql]] )
+
+
 
 # The script file mk-sql-data-01.cmd
 
-This script file runs against a MYSQL database and creates relational test data. 
+This script file runs against a MYSQL database and creates relational test data.
 
 Use the program "mysql" in order to execute the SQL commands.
 
@@ -18,7 +21,7 @@ mysql -u db2phpsite -pdb2phpsite < output/random-data-mysql.sql
 
 # The script file mk-sql-data-02-mysql.cmd
 
-This script file runs against a MYSQL database and creates relational test data. 
+This script file runs against a MYSQL database and creates relational test data.
 
 Use the program "mysql" in order to execute the SQL commands.
 
@@ -34,7 +37,7 @@ mysql -u db2phpsite -pdb2phpsite db2phpsite< output/random-fk-mysql.sql
 
 # The script file mk-sql-data-02-pdo-mysql.cmd
 
-This script file runs against an MySQL database with the PDO interface and creates relational test data. 
+This script file runs against an MySQL database with the PDO interface and creates relational test data.
 
 Use the program "mysql" in order to execute the SQL commands.
 
@@ -44,7 +47,7 @@ Use the program "mysql" in order to execute the SQL commands.
 
 ```
 
-## Import the test data into our database 
+## Import the test data into our database
 
 ```
 mysql -u db2phpsite -pdb2phpsite db2phpsite < output/random-fk-mysql-pdo.sql

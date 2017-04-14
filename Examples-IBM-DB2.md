@@ -1,8 +1,9 @@
-Before you can use the examples you have to prepare the following [[Prerequisites]]
+# check the prerequisites
+Before you can use the examples you have to have installed the fitting PHP libraries ([[Install-ibm_db2]] and [[Install-pdo_ibm]] )
 
 # The script file mk-sql-data-02-pdo-db2.cmd
 
-This script file runs against an IBM db2 database with the PDO interface and creates relational test data. 
+This script file runs against an IBM db2 database with the PDO interface and creates relational test data.
 
 Use the program "db2" in order to execute the SQL commands.
 
@@ -18,7 +19,7 @@ db2 -tf output/random-fk-ibm-pdo.sql
 
 # The script file mk-sql-data-02-db2.cmd
 
-This script file runs against an IBM db2 database with the native interface and creates relational test data. 
+This script file runs against an IBM db2 database with the native interface and creates relational test data.
 
 Use the program "db2" in order to execute the SQL commands.
 

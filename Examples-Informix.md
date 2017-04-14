@@ -1,8 +1,10 @@
-Before you can use the examples you have to prepare the following [[Prerequisites]]
+# check the prerequisites
+Before you can use the examples you have to have installed the fitting PHP libraries ( [[Install-pdo_informix]] )
+
 
 # The script file mk-sql-data-02-pdo-informix.cmd
 
-This script file runs against an Informix database with the PDO interface and creates relational test data. 
+This script file runs against an Informix database with the PDO interface and creates relational test data.
 
 Use the program "dbaccess" in order to execute the SQL commands.
 
@@ -11,7 +13,7 @@ Use the program "dbaccess" in order to execute the SQL commands.
 ./mk-sql-data.php --config examples/mk-sql-data-02-pdo-informix.cmd
 ```
 
-## Import the test data into our database 
+## Import the test data into our database
 
 Login via ifx-access.sql and then execute the SQL commands in random-fk-informix-pdo.sql
 

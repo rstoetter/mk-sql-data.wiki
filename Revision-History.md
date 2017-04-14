@@ -1,5 +1,7 @@
 ## Revision history of mk-sql-data
 
+- 2017-04-14 supports now MICROSOFT SQL Server
+- 2017-04-14 command "CONNECTION PARAMETERS ARE" replaces "DBAPARAMS =" 
 - 2017-04-09 supports now POSTGRESQL, too
 - 2017-04-09 added French test data
 - 2017-04-08 supports IBM DB2 and INFORMIX databases and PDO (PHP Database Objects)

@@ -1,8 +1,10 @@
-Before you can use the examples you have to prepare the following [[Prerequisites]]
+# check the prerequisites
+Before you can use the examples you have to have installed the fitting PHP libraries ([[Install PostgreSQL]] )
+
 
 # The script file mk-sql-data-02-pdo-pgsql.cmd
 
-This script file runs against a POSTGRESQL database with the PDO interface and creates relational test data. 
+This script file runs against a POSTGRESQL database with the PDO interface and creates relational test data.
 
 Use the program "psql" in order to execute the SQL commands.
 
@@ -18,7 +20,7 @@ psql  -h 192.168.1.66 -U db2phpsite -W db2phpsite -f output/random-fk-pdo-pgsql.
 
 # The script file mk-sql-data-02-pgsql.cmd
 
-This script file runs against an POSTGRESQL database with the native interface and creates relational test data. 
+This script file runs against an POSTGRESQL database with the native interface and creates relational test data.
 
 Use the program "psql" in order to execute the SQL commands.
 

@@ -1,6 +1,6 @@
 
 # check the prerequisites
-Before you can use the examples you have to have installed the PHP library mssql.so ([[Install mssql.md]])
+Before you can use the examples you have to have installed the PHP library mssql.so ([[Install mssql]])
 
 # The script file mk-sql-data-02-mssql.cmd
 

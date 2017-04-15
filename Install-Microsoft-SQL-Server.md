@@ -7,6 +7,7 @@
 ## get the Microsoft® ODBC driver for SQL Server® from the Microsoft website
 ## get the Microsoft® Command Line Utilities for SQL Server® from the Microsoft website
 
+## I used an USB Stick with the necessary files and this manual, which I converted with unix2dos and opened with notepad, in order to paste the commands via Ctl-V into the command line
 
 ## enable older dot net
 - we need dot net 3.5
@@ -22,7 +23,7 @@ net user AGT_SVC agtsvc@2017 /ADD
 net localgroup "Administratoren" "sqldba" /add
 ```
 
-## install the MS SQL server
+## insert the MS SQL Server CDROM and install the MS SQL server
 ```
 D:
 

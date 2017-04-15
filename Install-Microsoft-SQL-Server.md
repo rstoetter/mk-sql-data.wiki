@@ -122,7 +122,7 @@ net start "SQL SERVER (MSSQLINST)"
 
 ### check the connections
 ```
-netstat -ano |find -i 1433
+netstat -ano |find /i "1433"
 ```
 
 ### if there are problems:

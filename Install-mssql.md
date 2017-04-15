@@ -48,7 +48,7 @@ tsql -LH 192.168.1.83
    InstanceName MSSQLINST
     IsClustered No
         Version 12.0.5000.0
-            tcp 49751
+            tcp 1433
              np \\MSSQLSERVER\pipe\MSSQL$MSSQLINST\sql\query
 ```
 - ->use port 49751
@@ -63,7 +63,7 @@ joe /etc/freetds/freetds.conf
 ```
 [MSSQLSERVER]
         host = 192.168.1.83
-        port = 49751
+        port = 1433
 ```
 
 ### try out the connection

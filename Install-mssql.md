@@ -72,6 +72,10 @@ joe /etc/freetds/freetds.conf
 sqsh -U db2phpsite -P sql@2017 -S MSSQLSERVER
 ```
 
+###install the sample data
+```
+sqsh -U db2phpsite -P sql@2017 -S MSSQLSERVER  -D db2phpsite -a 1 -e -p < examples/mk-sql-data-init-mssql.sql
+```
 ### try out the example
 
 ```

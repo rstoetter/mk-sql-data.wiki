@@ -57,7 +57,7 @@ ipconfig /all
 ```
 Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Microsoft SQL Server\MSSQL12.MSSQL\MSSQLSERVER\LoginMode
 ```
-
+## restart SQL Server
 ```
 net stop "SQL SERVER (MSSQLINST)"
 net start "SQL SERVER (MSSQLINST)"
@@ -76,11 +76,14 @@ mkdir \tmp
 cd c:\tmp
 ```
 
-### create file 'enable-network.psl' wit the following content:
-
+## install sql powershell in PowerShell
 ```
 ImportModule "sqlps"
+```
 
+### create file 'enable-network.psl' with the following content:
+
+```
 $smo = 'Microsoft.SqlServer.Management.Smo.'
 $wmi = new-object ($smo + 'Wmi.ManagedComputer').
 
@@ -107,8 +110,15 @@ $Np
 
 
 ```
-PowerShell -noprofile -nologo -file enable.psl
+sqlps -noprofile -nologo -file enable.psl
 ```
+
+## restart SQL Server
+```
+net stop "SQL SERVER (MSSQLINST)"
+net start "SQL SERVER (MSSQLINST)"
+```
+
 
 ### check the connections
 ```

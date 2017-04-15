@@ -7,7 +7,7 @@
 ## get the Microsoft® ODBC driver for SQL Server® from the Microsoft website
 ## get the Microsoft® Command Line Utilities for SQL Server® from the Microsoft website
 
-## I used an USB Stick with the necessary files and this manual, which I converted with unix2dos and opened with notepad, in order to paste the commands via Ctl-V into the command line
+- I used an USB Stick with the necessary files and this manual, which I converted with unix2dos and opened with notepad, in order to paste the commands via Ctl-V into the command line
 
 ## enable older dot net
 - we need dot net 3.5
@@ -79,6 +79,8 @@ cd c:\tmp
 ### create file 'enable-network.psl' wit the following content:
 
 ```
+ImportModule "sqlps"
+
 $smo = 'Microsoft.SqlServer.Management.Smo.'
 $wmi = new-object ($smo + 'Wmi.ManagedComputer').
 
@@ -105,7 +107,7 @@ $Np
 
 
 ```
-sqlps -noprofile -nologo -file enable.psl
+PowerShell -noprofile -nologo -file enable.psl
 ```
 
 ### check the connections

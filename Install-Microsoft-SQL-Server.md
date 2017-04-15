@@ -113,6 +113,14 @@ $Np
 sqlps -noprofile -nologo -file enable.psl
 ```
 
+- use regedit
+- unset tcpdynamicports
+- set tcpport to the desired port (1433)
+```
+Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Microsoft SQL Server\MSSQL12.MSSQL\MSSQLSERVER\SuperSocketNetLib\Tcp\IPAll
+```
+
+
 ## restart SQL Server
 ```
 net stop "SQL SERVER (MSSQLINST)"

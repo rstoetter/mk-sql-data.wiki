@@ -317,23 +317,10 @@ GRANT DBADM, CREATETAB, BINDADD, CONNECT, CREATE_NOT_FENCED, IMPLICIT_SCHEMA, LO
 CONNECT TO phpsite USER db2phpsite USING db2phpsite
 ```
 
-## some setting good to know:
-
+## some settings good to know:
+```
 export IBM_DB_HOME=/opt/ibm/db2/V11.1
 export PATH=$PATH:$IBM_DB_HOME/bin
 export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:$IBM_DB_HOME/lib64
 alias db2="rlwrap db2"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+```

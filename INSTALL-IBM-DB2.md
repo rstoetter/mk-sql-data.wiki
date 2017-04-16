@@ -1,5 +1,5 @@
 
-# Installation of IBM DB2
+# Installation of IBM DB2 and our database
 
 
 # download the IBM DB2 software from the IBM website

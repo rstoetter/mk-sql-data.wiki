@@ -1,3 +1,8 @@
+
+## first of all the database should exist
+
+[[Install IBM DB2]]
+
 ## First download the IBM Data Server Client from the IBM web page
 ## Install the client software
 ```

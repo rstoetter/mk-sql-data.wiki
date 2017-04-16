@@ -48,7 +48,7 @@ tsql -LH 192.168.1.83
    InstanceName MSSQLINST
     IsClustered No
         Version 12.0.5000.0
-            tcp 49751
+            tcp 1433
              np \\MSSQLSERVER\pipe\MSSQL$MSSQLINST\sql\query
 ```
 - ->use port 49751
@@ -63,7 +63,7 @@ joe /etc/freetds/freetds.conf
 ```
 [MSSQLSERVER]
         host = 192.168.1.83
-        port = 49751
+        port = 1433
 ```
 
 ### try out the connection
@@ -72,6 +72,10 @@ joe /etc/freetds/freetds.conf
 sqsh -U db2phpsite -P sql@2017 -S MSSQLSERVER
 ```
 
+###install the sample data
+```
+sqsh -U db2phpsite -P sql@2017 -S MSSQLSERVER  -D db2phpsite -a 1 -e -p < examples/mk-sql-data-init-mssql.sql
+```
 ### try out the example
 
 ```

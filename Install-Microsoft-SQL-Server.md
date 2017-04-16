@@ -1,14 +1,18 @@
 
-## Install Windows Server
+## Install Windows Server (GUI not needed)
 
 [[Install Windows Server]]
 
 ## get the MS SQL Server 2014 CD from the Microsoft website
-## get the Microsoft® Command Line Utilities 13.1 for SQL Server® from the Microsoft website
+## get the Microsoft® ODBC driver for SQL Server® from the Microsoft website
+## get the Microsoft® Command Line Utilities for SQL Server® from the Microsoft website
+
+- I used an USB Stick with the necessary files and this manual, which I converted with unix2dos and opened with notepad, in order to paste the commands via Ctl-V into the command line
 
 ## enable older dot net
-
-dism /online /enable-feature /FeatureName:NetFX3 /all /Source:D.\sources\sxs /LimitAccess
+- we need dot net 3.5
+- use for the following command the windows server cdrom
+dism /online /enable-feature /FeatureName:NetFX3 /all /Source:D:\sources\sxs /LimitAccess
 
 ## create some users
 ```
@@ -19,7 +23,7 @@ net user AGT_SVC agtsvc@2017 /ADD
 net localgroup "Administratoren" "sqldba" /add
 ```
 
-## install the MS SQL server
+## insert the MS SQL Server CDROM and install the MS SQL server
 ```
 D:
 
@@ -27,15 +31,23 @@ setup.exe /Q /ACTION=Install /IAcceptSqlServerLicenseTerms /FEATURES=SQL
   /INSTANCENAME=MSSQLINST
   /SQLSYSADMINACCOUNTS=sqldba
   /SQLSVCACCOUNT=SQL_SVC /SQLSVCPASSWORD=sqlsvc@2017
-  /AGTSVCACCOUNT=AGT_SVC /AGTSVCPASSWORD=agtsvc@2017
-  /ASSYSADMINACCOUNT=sqldba
-  /ADDCURRENTUSERASSQLADMIN
+  /AGTSVCACCOUNT=AGT_SVC /AGTSVCPASSWORD=agtsvc@2017  
 ```
 
+## install the ODBC driver
+```
+msi msodbcsql.msi
+```
 ## install Microsoft® Command Line Utilities 13.1 for SQL Server®
 ```
 C:
 msi MsSqlCmdLnUtils.msi
+```
+
+## get the ip address of the machine
+
+```
+ipconfig /all
 ```
 
 ## only windows authentification (1) is allowed -> change to mixed authentication (2)
@@ -45,7 +57,7 @@ msi MsSqlCmdLnUtils.msi
 ```
 Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Microsoft SQL Server\MSSQL12.MSSQL\MSSQLSERVER\LoginMode
 ```
-
+## restart SQL Server
 ```
 net stop "SQL SERVER (MSSQLINST)"
 net start "SQL SERVER (MSSQLINST)"
@@ -64,7 +76,12 @@ mkdir \tmp
 cd c:\tmp
 ```
 
-### create file 'enable-network.psl' wit the following content:
+## install sql powershell in PowerShell
+```
+ImportModule "sqlps"
+```
+
+### create file 'enable-network.psl' with the following content:
 
 ```
 $smo = 'Microsoft.SqlServer.Management.Smo.'
@@ -96,9 +113,24 @@ $Np
 sqlps -noprofile -nologo -file enable.psl
 ```
 
+- use regedit
+- unset tcpdynamicports
+- set tcpport to the desired port (1433)
+```
+Computer\HKEY_LOCAL_MACHINE\Software\Microsoft\Microsoft SQL Server\MSSQL12.MSSQL\MSSQLSERVER\SuperSocketNetLib\Tcp\IPAll
+```
+
+
+## restart SQL Server
+```
+net stop "SQL SERVER (MSSQLINST)"
+net start "SQL SERVER (MSSQLINST)"
+```
+
+
 ### check the connections
 ```
-netstat -ano |find -i 1433
+netstat -ano |find /i "1433"
 ```
 
 ### if there are problems:

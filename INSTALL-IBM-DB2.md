@@ -121,7 +121,9 @@ chmod a+x /opt/ibm/db2/V11.1/adm/*
 
 # start db2
 /opt/ibm/db2/V11.1/adm/db2start
-
+```
+## optional: create db2 sample database
+```
 # create sample database
 su - db2inst1
 /opt/ibm/db2/V11.1/bin/db2sampl

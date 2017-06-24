@@ -40,17 +40,17 @@ cp /home/db2inst1/sqllib/db2profile /etc/profile.d/db2profile.sh
 
 ## Create the instance alias
 ```
-db2 "catalog tcpip node db2srv remote 192.168.1.67 server 50000"
-db2 "terminate"
+/opt/ibm/db2/V11.1/bin/db2 "catalog tcpip node db2srv remote 192.168.1.67 server 50000"
+/opt/ibm/db2/V11.1/bin/db2 "terminate"
 ```
 ## Create the database alias
 ```
-db2 "catalog database SAMPLE as SAMPLE at node db2srv authentication server"
-db2 "catalog database phpsite as phpsite at node db2srv authentication server"
-db2 "terminate"
+/opt/ibm/db2/V11.1/bin/db2 "catalog database SAMPLE as SAMPLE at node db2srv authentication server"
+/opt/ibm/db2/V11.1/bin/db2 "catalog database phpsite as phpsite at node db2srv authentication server"
+/opt/ibm/db2/V11.1/bin/db2 "terminate"
 ```
 ## Test the connection
 ```
-db2
+/opt/ibm/db2/V11.1/bin/db2
 CONNECT TO phpsite USER db2phpsite USING db2phpsite
 ```
